@@ -1,0 +1,39 @@
+@use "./style/button";
+
+// ── Variables ─────────────────────────────────────────
+$bg-main: #161616;
+$text-main: #f5f5f5;
+$accent: #d20d3b;
+
+$font-stack: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+  Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+// ── Reset ─────────────────────────────────────────────
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// ── Base Layout ───────────────────────────────────────
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: $bg-main;
+  color: $text-main;
+  font-family: $font-stack;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+// ── Utilities ─────────────────────────────────────────
+.highlight {
+  color: $accent;
+}
